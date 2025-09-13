@@ -10,7 +10,7 @@ import requests
 import time
 
 # Server configuration
-SERVER_BASE_URL = "http://localhost:8000"
+SERVER_BASE_URL = "http://localhost:8500"
 
 # Disable proxy for localhost connections
 PROXIES = {
